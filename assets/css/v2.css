@@ -281,3 +281,27 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: -0.02em; line-height: 
 .lang-toggle { display: inline-flex; padding: 3px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface); cursor: pointer; font: 600 12px/1 var(--mono); }
 .lang-toggle span { padding: 7px 10px; border-radius: 999px; color: var(--dim); transition: background .25s, color .25s; }
 html[lang="en"] .lang-toggle [data-lang="en"], html[lang="es"] .lang-toggle [data-lang="es"] { background: var(--surface-2); color: var(--text); }
+
+/* ============ Technical training ============ */
+.training { margin-top: 28px; border: 1px solid var(--line); border-radius: 24px; background: var(--surface); padding: clamp(22px, 4vw, 40px); }
+.training-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; padding-bottom: 24px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
+.training-head h3 { font-size: clamp(22px, 2.6vw, 28px); font-weight: 700; }
+.training-head p { margin: 0; color: var(--muted); max-width: 520px; font-size: 15px; }
+.training-head b { color: var(--accent); }
+.training-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.cred-group h4 { margin: 0 0 12px; font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--dim); }
+.cred-list { display: grid; gap: 10px; }
+.cred {
+  display: flex; flex-direction: column; gap: 8px; padding: 14px 40px 14px 16px; position: relative;
+  border: 1px solid var(--line); border-radius: 12px; background: rgba(0,0,0,.22);
+  transition: border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease);
+}
+.cred::after { content: "↗"; position: absolute; top: 13px; right: 14px; color: var(--dim); transition: color .25s, transform .25s var(--ease); }
+.cred:hover { border-color: rgba(245,165,36,.45); background: rgba(245,165,36,.05); transform: translateY(-2px); }
+.cred:hover::after { color: var(--accent); transform: translate(2px, -2px); }
+.cred-title { font: 600 15px/1.35 var(--display); color: var(--text); text-wrap: pretty; }
+.cred-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font: 12.5px var(--mono); color: var(--muted); }
+.cred-issuer { color: var(--text); opacity: .8; }
+.cred-hours { margin-left: auto; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) { .training-groups { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .training-groups { grid-template-columns: 1fr; } }
