@@ -305,3 +305,11 @@ html[lang="en"] .lang-toggle [data-lang="en"], html[lang="es"] .lang-toggle [dat
 .cred-hours { margin-left: auto; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); color: var(--muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 960px) { .training-groups { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 620px) { .training-groups { grid-template-columns: 1fr; } }
+
+/* Featured credential: spans 2×2 in the proof grid */
+.proof-feature { grid-column: span 2; grid-row: span 2; }
+.proof-feature img { aspect-ratio: auto; flex: 1; min-height: 0; object-fit: cover; object-position: center top; }
+.proof-feature .proof-body b { font-size: 18px; }
+.proof-tag { align-self: flex-start; margin-bottom: 4px; padding: 3px 8px; border-radius: 6px; font: 500 11.5px var(--mono); color: var(--accent); background: var(--accent-soft); border: 1px solid rgba(245,165,36,.35); }
+@media (max-width: 960px) { .proof-feature { grid-row: auto; } .proof-feature img { aspect-ratio: 790 / 628; } }
+@media (max-width: 460px) { .proof-feature { grid-column: auto; } }
