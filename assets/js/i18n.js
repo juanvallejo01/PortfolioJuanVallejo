@@ -3,12 +3,12 @@
 // Spanish copy; English is read from the HTML itself so it stays the single source.
 const ES = {
   'nav.clients': 'Clientes',
-  'exp.w0': '2026 — Actualidad', 'exp.t0': 'Fundador e ingeniero principal · <span class="org">ARVABRANCH</span>',
-  'exp.d0': 'Estudio de software para negocios de Latinoamérica: plataformas de reservas y pagos, portales para clientes y chatbots con IA para WhatsApp. Me encargo de la arquitectura, el desarrollo y el despliegue de punta a punta — desde la primera llamada con el cliente hasta producción en infraestructura propia.',
+  'exp.w0': '2025 — Actualidad', 'exp.t0': 'Ingeniero de software freelance · <span class="org">Independiente</span>',
+  'exp.d0': 'Desarrollo software para empresas e instituciones públicas de Latinoamérica: plataformas de reservas y pagos, portales públicos y chatbots con IA para WhatsApp. Me encargo de la arquitectura, el desarrollo y el despliegue de punta a punta — desde los requisitos hasta producción en infraestructura propia.',
   'exp.t6': 'Desarrollador de software · <span class="org">Incubadora Comba I+D (USC)</span>',
   'exp.d6': 'Coautor de <b>BabyMom</b>, app en Flutter para madres lactantes — registro de lactancia, seguimiento del crecimiento del bebé, gestión de banco de leche y agenda de asesorías. Registrada como software ante la Dirección Nacional de Derecho de Autor (DNDA), dic 2025.',
   'cl.kicker': '02 — Proyectos para clientes', 'cl.title': 'En producción, para clientes reales.',
-  'cl.sub': 'Plataformas, portales y automatizaciones que construí y mantengo en producción — varias a través de ARVABRANCH, el estudio de software que fundé.',
+  'cl.sub': 'Plataformas, portales y automatizaciones que diseñé, construí y mantengo en producción para empresas e instituciones públicas.',
   'cl.lead': 'Ingeniero principal', 'cl.auto': 'Ingeniero de automatización', 'cl.full': 'Desarrollador full-stack',
   'cl.fon': 'Portal público del fondo de desarrollo de Buenaventura y su plan PIEDB 2040: bilingüe ES/EN, modo de alto contraste, PQRS ciudadanas, mapa de proyectos, centro de documentos y boletín con consentimiento de datos.',
   'cl.uni': 'Chatbot de WhatsApp y automatización de atención para una IPS con tres sedes en Buenaventura — responde a los pacientes y enruta las solicitudes de citas sin triaje manual.',
